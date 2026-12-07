@@ -3,7 +3,7 @@ import java.util.*;
 public class missing {
     public static int misarr(int arr []){
         //arr ke length find karenge - arr me total n element honge 1 missing hai so
-        int n = arr.length;
+        int n = arr.length+1;
         int arrsum = 0;
         int sum = n*(n+1)/2;
 
