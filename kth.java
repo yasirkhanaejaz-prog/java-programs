@@ -1,4 +1,4 @@
-
+// to find the kth smallest element in the given array
 import java.util.*;
 
 public class kth {
