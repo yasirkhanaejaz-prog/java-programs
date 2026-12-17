@@ -4,7 +4,7 @@
 import java.util.*;
 public class floor {
     public static int floorofarr(int arr[],int x){
-        int lo = 0, hi = arr.length-1, index = -1;
+        int lo = 0, hi = arr.length-1;
         while (lo<=hi){
             int mid = (lo+hi)/2;
             if(arr[mid]==x){
@@ -14,7 +14,7 @@ public class floor {
             hi = mid-1;
             }
             else {
-                index = mid;
+                
                 lo = mid+1;
             }
         }
