@@ -10,10 +10,10 @@ public class k {
             int mid = lo + (hi-lo)/2;
             // if the number of missing element is less then k
             if(arr[mid] - mid-1 < k ){
-                //move left 
+                //move right
                 lo = mid +1;
             }
-            //move right
+            //move left
             else hi = mid -1;
         }
         return lo + k;
