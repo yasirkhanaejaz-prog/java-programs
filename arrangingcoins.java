@@ -1,4 +1,4 @@
-// abhi push nhi kiya
+
 // leetcode 441
 // arranging coins in staircase 
 
