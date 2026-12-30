@@ -2,10 +2,12 @@
 import java.util.*;
 public class count {
     public static void counting(int arr[]){
+    // find the largest
         int largest = Integer.MIN_VALUE;
         for(int i = 0; i<arr.length; i++){
             largest = Math.max(largest,arr[i]);
         }
+        // create new arr 
         int count [] = new int[largest+1];
         for(int i = 0; i<arr.length; i++){
             count[arr[i]]++;
