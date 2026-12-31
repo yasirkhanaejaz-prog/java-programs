@@ -1,4 +1,4 @@
-//binary search in desencding order
+//binary search in given array in desencding order
 
 import java.util.*;
 public class bd {
