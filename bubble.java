@@ -15,7 +15,7 @@ public class bubble {
         }
     }
 
-// lil bit optimized
+// lil bit optimized approach
 
     public static void sort(int arr []){
         int n = arr.length;
