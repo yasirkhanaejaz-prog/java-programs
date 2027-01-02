@@ -1,6 +1,6 @@
 import java.util.*;
 public class finddup {
-    // approach 1
+    // approach 1 or brute force
     public static int duplicates(int arr []){
 
         int dup = arr[0];
